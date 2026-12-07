@@ -268,12 +268,12 @@ function measure(){
  const top=rot.getBoundingClientRect().top+window.scrollY,W=rot.clientWidth,strip=(W-Math.min(W,1320))/2+40;
  rsvg.innerHTML='';lager.querySelectorAll('.vblad').forEach(e=>e.remove());
  if(strip<48||W<800){geo=null;document.querySelectorAll('rect.kc').forEach(r=>{r.setAttribute('x',0);r.setAttribute('width',1440);});lager.style.height='0';return;}
- const xL=strip*.42,xR=W-strip*.42,sc=W/1440,ky=kr.getBoundingClientRect().top+window.scrollY-top;
+ const fx=Math.min(.5,.42+Math.max(0,strip-100)/1000),xL=strip*fx,xR=W-strip*fx,sc=W/1440,ky=kr.getBoundingClientRect().top+window.scrollY-top;
  const gY=x=>{const xv=x/sc,xr=Math.abs(xv-720),t=(xr%240)/240;return ky+(8+44*Math.sin(Math.PI*t)+6*Math.sin(xr/18))*sc;};
  const gyL=gY(xL),gyR=gY(xR),gy=Math.min(gyL,gyR);
  const bandY=(i,x)=>{const b=document.getElementById('band'+i).getBoundingClientRect();const xv=(i%2===0)?1440-x/sc:x/sc;return b.top+window.scrollY-top+10+(75+48*Math.sin(xv/1440*Math.PI*4+0.4))*sc;};
  const segs=[[xL,gyL,bandY(1,xL),-1],[xR,gyR,bandY(1,xR),1],[xR,bandY(1,xR),bandY(2,xR)],[xL,bandY(2,xL),bandY(3,xL)],[xR,bandY(3,xR),bandY(4,xR)]];
- const amp=Math.max(5,Math.min(16,strip*.2-4)),per=58,paths=[],leaves=[];let n=0;
+ const amp=Math.max(5,Math.min(22,strip*.2-4)),per=58,paths=[],leaves=[];let n=0;
  const X=(x,y,k)=>{const b=segs[k][1]+(segs[k][3]?46:0);return y<b?x:x+amp*Math.sin((y-b)/per)*Math.min(1,(y-b)/60);};
  segs.forEach(([x,y0,y1,hook],k)=>{
   let d='M'+x+' '+y0.toFixed(1);

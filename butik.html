@@ -70,6 +70,19 @@ header a[aria-label="Common Ground, startsida"]{gap:8px!important}header a[aria-
 }
 @media (prefers-reduced-motion:reduce){.cg-hamb-ikon i{transition:none}}
 @media (max-width:380px){header a[aria-label="Common Ground, startsida"] span{display:none}}
+
+.cg-mlogo,.cg-bottnav{display:none}
+@media (max-width:760px){
+body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+.kedja{animation:none!important}
+.cg-bottnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:rgba(238,233,233,.97);border-top:2px solid #16301A;box-shadow:0 -6px 18px rgba(22,48,26,.08)}
+.cg-bpelare{display:block;flex:none}.cg-bpelare svg{display:block;width:30px;height:41px}
+.cg-bmitt{flex:1;display:flex;align-items:center;justify-content:center;gap:20px}
+.cg-bhem{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:48px}
+.cg-bboka{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:23px;background:#16301A;color:#EEE9E9!important;font:600 16px 'Source Sans 3',system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.cg-bhem:focus-visible,.cg-bboka:focus-visible{outline:3px solid #355B31;outline-offset:3px}
+}
+@media (max-width:340px){.cg-bpelare{display:none}}
 /* /mobil */
 </style>
 <style></style>
@@ -143,7 +156,13 @@ header a[aria-label="Common Ground, startsida"]{gap:8px!important}header a[aria-
 </div>
 <img src="assets/visitkort-mockup.jpg" alt="Common Grounds visitkort, en mörkgrön framsida med logotyp och en ljus baksida med kontaktuppgifter, på arkitektritningar bredvid en olivkvist" style="display: block; width: 100%; height: min(100vh, 56.25vw); object-fit: cover; object-position: center">
 <p style="margin: 0; padding: 0 40px 28px; max-width: 1240px; margin-inline: auto; font-size: 13px; color: #C9C2B4">Konceptprojekt – Common Ground är ett fiktivt företag. Bilderna är AI-genererade visualiseringar.</p>
-</footer></div>
+</footer>
+<nav class="cg-bottnav" aria-label="Snabbval">
+<span class="cg-bpelare" aria-hidden="true"><svg viewBox="0 0 70 96" aria-hidden="true"><g fill="none" stroke="#16301A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14V8h-6v10h12V6M56 14V8h6v10H50V6"/><path d="M8 6c18 4 36 4 54 0"/><path d="M20 20v64M28 20v64M35 20v64M42 20v64M50 20v64"/><path d="M16 84h38M12 90h46"/></g></svg></span>
+<div class="cg-bmitt"><a class="cg-bhem" href="index.html" aria-label="Common Ground, startsida"><svg viewBox="0 0 37.0 23.0" width="46" height="29" aria-hidden="true" style="display:block"><path d="M 8.01 15.01 L 8.01 10.81 Q 8.01 8.01 10.81 8.01 L 12.21 8.01 Q 15.01 8.01 15.01 10.81 L 15.01 19.21 Q 15.01 22.01 12.21 22.01 L 3.81 22.01 Q 1.01 22.01 1.01 19.21 L 1.01 3.81 Q 1.01 1.01 3.73 1.66 Q 18.51 5.21 33.29 1.66 Q 36.01 1.01 36.01 3.81 L 36.01 19.21 Q 36.01 22.01 33.21 22.01 L 24.81 22.01 Q 22.01 22.01 22.01 19.21 L 22.01 10.81 Q 22.01 8.01 24.81 8.01 L 26.21 8.01 Q 29.01 8.01 29.01 10.81 L 29.01 15.01" fill="none" stroke="#16301A" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="cg-bboka" href="index.html#kontakt">Boka ett möte</a></div>
+<span class="cg-bpelare" aria-hidden="true" style="transform: scaleX(-1)"><svg viewBox="0 0 70 96" aria-hidden="true"><g fill="none" stroke="#16301A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14V8h-6v10h12V6M56 14V8h6v10H50V6"/><path d="M8 6c18 4 36 4 54 0"/><path d="M20 20v64M28 20v64M35 20v64M42 20v64M50 20v64"/><path d="M16 84h38M12 90h46"/></g></svg></span>
+</nav>
+</div>
 <script>
 (()=>{const bs=[...document.querySelectorAll('.cg-hamb')];if(!bs.length)return;
 const set=o=>{bs.forEach(b=>{b.setAttribute('aria-expanded',o);b.lastElementChild.textContent=o?'Stäng':'Meny';});document.querySelectorAll('nav.cg-meny').forEach(n=>n.classList.toggle('oppen',o));};

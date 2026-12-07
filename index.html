@@ -24,7 +24,7 @@ a{color:#355B31}a:hover{color:#16301A}
 @keyframes rita{to{stroke-dashoffset:0}}
 .knapp{transition:background .2s,color .2s,transform .2s}.knapp:hover{transform:translateY(-2px)}
 .kort img{transition:transform .6s ease}.kort:hover img{transform:scale(1.04)}
-@media (max-width:760px){.pelare{display:none}}
+@media (max-width:760px){.pelare svg{width:54px;height:74px}}
 .boka{position:relative}
 .boka .kk{position:absolute;left:50%;top:50%;transform:translate(-50%,-41%);pointer-events:none;overflow:visible}
 .boka .ks{stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.1s ease-out}
@@ -77,7 +77,7 @@ nav.cg-meny.oppen .navl{display:flex!important;align-items:center;min-height:52p
 nav.cg-meny.oppen .navl::after{display:none}
 nav.cg-meny.oppen .navl[aria-current="page"]{color:#355B31!important;box-shadow:inset 4px 0 0 #355B31;padding-left:16px}
 nav.cg-meny.oppen .knapp{justify-content:center;margin-top:16px;min-height:52px!important}
-.cg-navrad{flex-wrap:wrap;justify-content:center!important;padding:10px 0!important}
+.cg-navrad{flex-wrap:wrap;justify-content:space-between!important;padding:6px 0!important;row-gap:4px!important}.cg-navrad>.pelare:first-child{order:0}.cg-navrad>.cg-hamb{order:1}.cg-navrad>.pelare:last-child{order:2}.cg-navrad>nav{order:3}
 header>div[style*="min-height: 72px"]{justify-content:space-between!important}
 header a[aria-label="Common Ground, startsida"]{gap:8px!important}header a[aria-label="Common Ground, startsida"] span{font-size:14px!important;letter-spacing:.1em!important}header a[aria-label="Common Ground, startsida"] svg{width:34px;height:auto}
 .cg-snabbmeny{order:1;margin-left:auto}.cg-snabb-hamb{order:2}.cg-snabbmeny.oppen{order:3;margin-left:0}

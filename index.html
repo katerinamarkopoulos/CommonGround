@@ -77,7 +77,7 @@ nav.cg-meny.oppen .navl{display:flex!important;align-items:center;min-height:52p
 nav.cg-meny.oppen .navl::after{display:none}
 nav.cg-meny.oppen .navl[aria-current="page"]{color:#355B31!important;box-shadow:inset 4px 0 0 #355B31;padding-left:16px}
 nav.cg-meny.oppen .knapp{justify-content:center;margin-top:16px;min-height:52px!important}
-header.cg-huvud{display:flex;flex-direction:column;padding:14px 20px 0!important}.cg-tempel,.cg-linje{display:none!important}.cg-navrad{order:-1;flex-wrap:wrap;justify-content:space-between!important;padding:0 0 12px!important}.cg-mlogo{display:flex!important}.cg-navrad>nav{order:3}.kedja{margin:0 -20px 8px!important}
+header.cg-huvud{display:flex;flex-direction:column;padding:14px 20px 0!important}.cg-tempel,.cg-linje{display:none!important}.cg-navrad{order:-1;flex-wrap:wrap;justify-content:space-between!important;padding:0 0 12px!important}.cg-mlogo{display:flex!important}.cg-navrad>nav{order:3}
 header>div[style*="min-height: 72px"]{justify-content:space-between!important}
 header a[aria-label="Common Ground, startsida"]{gap:8px!important}header a[aria-label="Common Ground, startsida"] span{font-size:14px!important;letter-spacing:.1em!important}header a[aria-label="Common Ground, startsida"] svg{width:34px;height:auto}
 .cg-snabbmeny{order:1;margin-left:auto}.cg-snabb-hamb{order:2}.cg-snabbmeny.oppen{order:3;margin-left:0}
@@ -87,19 +87,11 @@ header a[aria-label="Common Ground, startsida"]{gap:8px!important}header a[aria-
 @media (max-width:900px){.cg-verk{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:40px 24px!important}}
 @media (max-width:600px){.cg-verk{grid-template-columns:1fr!important}}
 
-.cg-mlogo,.cg-bottnav{display:none}
+.cg-mlogo{display:none}
 @media (max-width:760px){
 nav.cg-snabbmeny:not(.oppen){display:none!important}.cg-snabb-hamb{margin-left:auto}div:has(>#snabbmeny){column-gap:12px!important}div:has(>div>#snabbmeny){background:#EEE9E9!important}a[aria-label="Common Ground, till toppen"]{gap:8px!important}a[aria-label="Common Ground, till toppen"] svg{width:34px;height:auto}a[aria-label="Common Ground, till toppen"] span{font-size:14px!important;letter-spacing:.1em!important}
-body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
-.kedja{animation:none!important}
-.cg-bottnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:rgba(238,233,233,.97);border-top:2px solid #16301A;box-shadow:0 -6px 18px rgba(22,48,26,.08)}
-.cg-bpelare{display:block;flex:none}.cg-bpelare svg{display:block;width:30px;height:41px}
-.cg-bmitt{flex:1;display:flex;align-items:center;justify-content:center;gap:20px}
-.cg-bhem{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:48px}
-.cg-bboka{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:23px;background:#16301A;color:#EEE9E9!important;font:600 16px 'Source Sans 3',system-ui,sans-serif;text-decoration:none;white-space:nowrap}
-.cg-bhem:focus-visible,.cg-bboka:focus-visible{outline:3px solid #355B31;outline-offset:3px}
+.kedja{display:none!important}
 }
-@media (max-width:340px){.cg-bpelare{display:none}}
 /* /mobil */
 </style>
 <style>.snabb{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(238,233,233,.97);border-bottom:2px solid #16301A;box-shadow:0 6px 18px rgba(22,48,26,.08);transition:transform .35s ease,visibility .35s;transform:translateY(-110%);visibility:hidden}.snabb.visa{transform:none;visibility:visible}.gstam{stroke-dasharray:1000;stroke-dashoffset:0;animation:gstam 1.8s ease-out both}@keyframes gstam{from{stroke-dashoffset:1000}}@media (prefers-reduced-motion:reduce){.gstam,.snabb{animation:none;transition:none}}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
@@ -248,11 +240,6 @@ body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
 <img src="assets/visitkort-mockup.jpg" alt="Common Grounds visitkort, en mörkgrön framsida med logotyp och en ljus baksida med kontaktuppgifter, på arkitektritningar bredvid en olivkvist" style="display: block; width: 100%; height: min(100vh, 56.25vw); object-fit: cover; object-position: center">
 <p style="margin: 0; padding: 0 40px 28px; max-width: 1240px; margin-inline: auto; font-size: 13px; color: #C9C2B4">Konceptprojekt – Common Ground är ett fiktivt företag. Bilderna är AI-genererade visualiseringar.</p>
 </footer>
-<nav class="cg-bottnav" aria-label="Snabbval">
-<span class="cg-bpelare" aria-hidden="true"><svg viewBox="0 0 70 96" aria-hidden="true"><g fill="none" stroke="#16301A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14V8h-6v10h12V6M56 14V8h6v10H50V6"/><path d="M8 6c18 4 36 4 54 0"/><path d="M20 20v64M28 20v64M35 20v64M42 20v64M50 20v64"/><path d="M16 84h38M12 90h46"/></g></svg></span>
-<div class="cg-bmitt"><a class="cg-bhem" href="#start" aria-label="Common Ground, startsida"><svg viewBox="0 0 37.0 23.0" width="46" height="29" aria-hidden="true" style="display:block"><path d="M 8.01 15.01 L 8.01 10.81 Q 8.01 8.01 10.81 8.01 L 12.21 8.01 Q 15.01 8.01 15.01 10.81 L 15.01 19.21 Q 15.01 22.01 12.21 22.01 L 3.81 22.01 Q 1.01 22.01 1.01 19.21 L 1.01 3.81 Q 1.01 1.01 3.73 1.66 Q 18.51 5.21 33.29 1.66 Q 36.01 1.01 36.01 3.81 L 36.01 19.21 Q 36.01 22.01 33.21 22.01 L 24.81 22.01 Q 22.01 22.01 22.01 19.21 L 22.01 10.81 Q 22.01 8.01 24.81 8.01 L 26.21 8.01 Q 29.01 8.01 29.01 10.81 L 29.01 15.01" fill="none" stroke="#16301A" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="cg-bboka" href="#kontakt">Boka ett möte</a></div>
-<span class="cg-bpelare" aria-hidden="true" style="transform: scaleX(-1)"><svg viewBox="0 0 70 96" aria-hidden="true"><g fill="none" stroke="#16301A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14V8h-6v10h12V6M56 14V8h6v10H50V6"/><path d="M8 6c18 4 36 4 54 0"/><path d="M20 20v64M28 20v64M35 20v64M42 20v64M50 20v64"/><path d="M16 84h38M12 90h46"/></g></svg></span>
-</nav>
 
 </div>
 <script>
